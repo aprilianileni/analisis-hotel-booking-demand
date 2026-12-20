@@ -26,7 +26,31 @@ Dataset mencakup informasi jenis hotel, waktu pemesanan, jumlah tamu, lama mengi
 - Reservasi yang tidak dibatalkan memiliki rata-rata lead time 70,18 hari.
 - Model Random Forest memperoleh akurasi sebesar 71,63%.
 
-## Tools
+## Cara Menjalankan Proyek
+
+### 1. Menjalankan Notebook
+Notebook dapat dijalankan menggunakan Google Colab atau Jupyter Notebook.
+
+Buka file `ML_Leni_Apriliani.ipynb`, kemudian jalankan seluruh sel secara berurutan.
+
+### 2. Menjalankan Dashboard Secara Lokal
+Pastikan Python sudah terinstal, kemudian jalankan perintah berikut melalui terminal:
+
+```bash
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
+
+### 3. Dashboard Online
+Dashboard dapat diakses melalui tautan berikut:
+
+[Hotel Booking Demand Dashboard](https://aprilianileni-analisis-hotel-booking-demand-dashboard-kv9ved.streamlit.app/)
+
+## Screenshot Dashboard
+
+![Hotel Booking Demand Dashboard](dashboard.png)
+
+## Tools dan Library
 - Python
 - Google Colab
 - Pandas
@@ -34,3 +58,4 @@ Dataset mencakup informasi jenis hotel, waktu pemesanan, jumlah tamu, lama mengi
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Streamlit
